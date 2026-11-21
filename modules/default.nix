@@ -10,17 +10,17 @@
     #"programs/obsidian"
     "services/openssh"
     "system/swaylock"
-    "services/docker"
+
     "system/ly"
     # "utils/lazygit"
     "system/niri"
     "programs/neovim"
     "programs/kdeconnect"
     "services/tailscale"
-  ];
-  desktopUtils = map (module: my-variables.modulesPath + "/utils" + "/${module}") [
     "disk/udisk"
     "disk/gparted"
+  ];
+  desktopUtils = map (module: my-variables.modulesPath + "/utils" + "/${module}") [
     "home_inbox"
   ];
   desktopPrograms = map (module: my-variables.modulesPath + "/programs" + "/${module}") [
@@ -39,6 +39,7 @@
     "navidrome"
     # "syncthing"
     # "xmrig"
+    "docker"
   ];
 
   thinkpadSystem = map (module: my-variables.modulesPath + "/system" + "/${module}") [

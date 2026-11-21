@@ -117,7 +117,6 @@
     LANG = "de_DE.UTF-8";
   };
   environment.systemPackages = with pkgs; [
-
     ((pkgs.ffmpeg-full.override {withUnfree = true;}).overrideAttrs (_: {doCheck = false;}))
     # alacritty
     # alsa-utils

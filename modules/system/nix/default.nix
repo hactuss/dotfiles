@@ -6,6 +6,7 @@
 }: {
   environment.systemPackages = with pkgs; [
     nil
+    /*
     deadnix
     nix-melt
     nix-output-monitor
@@ -14,6 +15,7 @@
     nixfmt-tree
     vulnix
     nixdoc
+    */
   ];
 
   programs.nix-ld = {
