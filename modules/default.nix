@@ -17,8 +17,8 @@
     "programs/neovim"
     "programs/kdeconnect"
     "services/tailscale"
-    "disk/udisk"
-    "disk/gparted"
+    "utils/disk/udisk"
+    "utils/disk/gparted"
   ];
   desktopUtils = map (module: my-variables.modulesPath + "/utils" + "/${module}") [
     "home_inbox"
