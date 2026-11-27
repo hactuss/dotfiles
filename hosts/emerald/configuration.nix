@@ -39,6 +39,7 @@
   security.polkit.enable = true;
   networking.networkmanager.enable = true;
 
+  # networking.firewall.trustedInterfaces = ["virbr0"];
   # Set your time zone.
   time.timeZone = my-variables.timezone;
   services.xserver.videoDrivers = ["nvidia"];
@@ -130,6 +131,7 @@
       "wheel"
       "syncthing"
       "samba"
+      "libvirtd"
     ];
   };
   environment.sessionVariables = {
@@ -227,6 +229,9 @@
     enable = true;
     enableSSHSupport = true;
   };
+
+  virtualisation.libvirtd.enable = true;
+  programs.virt-manager.enable = true;
 
   # List services that you want to enable:
 
