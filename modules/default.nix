@@ -36,7 +36,7 @@
   desktopServices = map (module: my-variables.modulesPath + "/services" + "/${module}") [
     "samba"
     "jellyfin"
-    "navidrome"
+    # "navidrome"
     # "syncthing"
     # "xmrig"
     "docker"
@@ -48,7 +48,7 @@
   ];
   thinkpadPrograms = map (module: my-variables.modulesPath + "/programs" + "/${module}") [];
   thinkpadServices = map (module: my-variables.modulesPath + "/services" + "/${module}") [
-    # "syncthing
+    # "syncthing"
   ];
   thinkpadUtils = map (module: my-variables.modulesPath + "/utils" + "/${module}") [];
 }
