@@ -5,6 +5,7 @@
       enable = true;
       directory = "/home/${my-variables.username}";
       user = "${my-variables.username}";
+      /*
       files = {
         ".bashrc".source = ./../../../configfiles/.bashrc;
         ".config/niri/config.kdl".source = ./../../../configfiles/niri/config-opal.kdl;
@@ -21,7 +22,8 @@
 
         #"./.config/kdedefaults/kdeglobals".source = ./../../../configfiles/kdedefaults/kdeglobals;
         # "./.config/kdeglobals".source = ./../../../configfiles/kdeglobals;
-      };
+        };
+      */
     };
   };
 }

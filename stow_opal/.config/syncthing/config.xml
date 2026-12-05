@@ -1,14 +1,15 @@
 <configuration version="52">
-    <folder id="32gke-sygqz" label="undertale" path="~/.config/UNDERTALE" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
+    <folder id="/home/hactuss/Obsidian Vault" label="/home/hactuss/Obsidian Vault" path="~/Obsidian Vault" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
         <filesystemType>basic</filesystemType>
-        <device id="P3DFTEM-KNVCV6P-WO5SDEU-WBWCHXL-CJKHDWH-OASDMTO-LUMVE6W-6WZV4Q2" introducedBy="">
+        <device id="MY7ZZ6S-US7AVDB-S4ZTBDD-2TUA6QN-FB7KNBF-E7L5MF3-JKNRJMX-YPH5VAF" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <device id="VSQM2BJ-N4D75ZK-66PTJI6-YZEY3KN-4LFCT4Q-TPI6FNO-CROT3ZC-5UWE5QL" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <minDiskFree unit="%">1</minDiskFree>
-        <versioning>
+        <versioning type="simple">
+            <param key="keep" val="10"></param>
             <cleanupIntervalS>3600</cleanupIntervalS>
             <fsPath></fsPath>
             <fsType>basic</fsType>
@@ -43,16 +44,17 @@
             <maxTotalSize>4096</maxTotalSize>
         </xattrFilter>
     </folder>
-    <folder id="lgwi6-fpwn4" label="deltarune" path="/home/hactuss/lgwi6-fpwn4" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
+    <folder id="/home/hactuss/deltarune" label="/home/hactuss/deltarune" path="/home/hactuss/.steam/steam/steamapps/compatdata/1671210/pfx/drive_c/users/steamuser/AppData/Local/DELTARUNE" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
         <filesystemType>basic</filesystemType>
-        <device id="P3DFTEM-KNVCV6P-WO5SDEU-WBWCHXL-CJKHDWH-OASDMTO-LUMVE6W-6WZV4Q2" introducedBy="">
+        <device id="MY7ZZ6S-US7AVDB-S4ZTBDD-2TUA6QN-FB7KNBF-E7L5MF3-JKNRJMX-YPH5VAF" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <device id="VSQM2BJ-N4D75ZK-66PTJI6-YZEY3KN-4LFCT4Q-TPI6FNO-CROT3ZC-5UWE5QL" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <minDiskFree unit="%">1</minDiskFree>
-        <versioning>
+        <versioning type="simple">
+            <param key="keep" val="10"></param>
             <cleanupIntervalS>3600</cleanupIntervalS>
             <fsPath></fsPath>
             <fsType>basic</fsType>
@@ -87,16 +89,17 @@
             <maxTotalSize>4096</maxTotalSize>
         </xattrFilter>
     </folder>
-    <folder id="m2fzo-4w3mb" label="Obsidian Vault" path="/home/hactuss/Obsidian Vault" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
+    <folder id="/home/hactuss/undertale" label="/home/hactuss/undertale" path="~/.config/UNDERTALE" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
         <filesystemType>basic</filesystemType>
-        <device id="P3DFTEM-KNVCV6P-WO5SDEU-WBWCHXL-CJKHDWH-OASDMTO-LUMVE6W-6WZV4Q2" introducedBy="">
+        <device id="MY7ZZ6S-US7AVDB-S4ZTBDD-2TUA6QN-FB7KNBF-E7L5MF3-JKNRJMX-YPH5VAF" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <device id="VSQM2BJ-N4D75ZK-66PTJI6-YZEY3KN-4LFCT4Q-TPI6FNO-CROT3ZC-5UWE5QL" introducedBy="">
             <encryptionPassword></encryptionPassword>
         </device>
         <minDiskFree unit="%">1</minDiskFree>
-        <versioning>
+        <versioning type="simple">
+            <param key="keep" val="10"></param>
             <cleanupIntervalS>3600</cleanupIntervalS>
             <fsPath></fsPath>
             <fsType>basic</fsType>
@@ -131,10 +134,21 @@
             <maxTotalSize>4096</maxTotalSize>
         </xattrFilter>
     </folder>
-    <device id="P3DFTEM-KNVCV6P-WO5SDEU-WBWCHXL-CJKHDWH-OASDMTO-LUMVE6W-6WZV4Q2" name="emerald" compression="metadata" introducer="false" skipIntroductionRemovals="false" introducedBy="">
+    <device id="MY7ZZ6S-US7AVDB-S4ZTBDD-2TUA6QN-FB7KNBF-E7L5MF3-JKNRJMX-YPH5VAF" name="opal" compression="metadata" introducer="false" skipIntroductionRemovals="false" introducedBy="">
         <address>dynamic</address>
         <paused>false</paused>
         <autoAcceptFolders>false</autoAcceptFolders>
+        <maxSendKbps>0</maxSendKbps>
+        <maxRecvKbps>0</maxRecvKbps>
+        <maxRequestKiB>0</maxRequestKiB>
+        <untrusted>false</untrusted>
+        <remoteGUIPort>0</remoteGUIPort>
+        <numConnections>0</numConnections>
+    </device>
+    <device id="PK4L3SO-5Z2LKGP-RDF7Z7F-B7W4H2W-QWPOMYT-XHG5CYN-DGJDFLM-LM6BEQD" name="iPad" compression="metadata" introducer="false" skipIntroductionRemovals="false" introducedBy="">
+        <address>dynamic</address>
+        <paused>false</paused>
+        <autoAcceptFolders>true</autoAcceptFolders>
         <maxSendKbps>0</maxSendKbps>
         <maxRecvKbps>0</maxRecvKbps>
         <maxRequestKiB>0</maxRequestKiB>
@@ -156,9 +170,9 @@
     <gui enabled="true" tls="false" sendBasicAuthPrompt="false">
         <address>127.0.0.1:8384</address>
         <user>hactuss</user>
-        <password>Copper9</password>
+        <password>$2a$10$uXkJaMwJamMVnjFANFi.yOaJS/upAjpj7PTUXCzxjL0u37qew8xta</password>
         <metricsWithoutAuth>false</metricsWithoutAuth>
-        <apikey>bVaw2s3XQFmHnNPHYaCrTo9ovxxgDQ6V</apikey>
+        <apikey>U4CYm9Ti4kNL7LfnjMh6qD9R7XVe6z7s</apikey>
         <theme>default</theme>
         <sessionCookieDurationS>604800</sessionCookieDurationS>
         <sessionCookiePath>/</sessionCookiePath>
@@ -181,8 +195,8 @@
         <natLeaseMinutes>60</natLeaseMinutes>
         <natRenewalMinutes>30</natRenewalMinutes>
         <natTimeoutSeconds>10</natTimeoutSeconds>
-        <urAccepted>-1</urAccepted>
-        <urSeen>3</urSeen>
+        <urAccepted>0</urAccepted>
+        <urSeen>0</urSeen>
         <urUniqueID></urUniqueID>
         <urURL>https://data.syncthing.net/newdata</urURL>
         <urPostInsecurely>false</urPostInsecurely>
@@ -190,7 +204,6 @@
         <autoUpgradeIntervalH>12</autoUpgradeIntervalH>
         <upgradeToPreReleases>false</upgradeToPreReleases>
         <keepTemporariesH>24</keepTemporariesH>
-        <cacheIgnoredFiles>false</cacheIgnoredFiles>
         <progressUpdateIntervalS>5</progressUpdateIntervalS>
         <limitBandwidthInLan>false</limitBandwidthInLan>
         <minHomeDiskFree unit="%">1</minHomeDiskFree>
@@ -219,11 +232,10 @@
         <connectionPriorityRelay>50</connectionPriorityRelay>
         <connectionPriorityUpgradeThreshold>0</connectionPriorityUpgradeThreshold>
     </options>
-    <remoteIgnoredDevice time="2026-08-06T18:36:16.177Z" id="K7FKBUX-LZY2CJW-F2GEUXV-ZYBJUUN-AW7ONQ6-5575B42-CSRKHZK-K7R2IAQ" name="Pixel 8a" address="[fe80::b04b:f4ff:feba:89ee%enp3s0]:22000"></remoteIgnoredDevice>
     <defaults>
-        <folder id="" label="" path="/home/hactuss" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
+        <folder id="" label="" path="" type="sendreceive" rescanIntervalS="3600" fsWatcherEnabled="true" fsWatcherDelayS="10" fsWatcherTimeoutS="0" ignorePerms="false" autoNormalize="true">
             <filesystemType>basic</filesystemType>
-            <device id="P3DFTEM-KNVCV6P-WO5SDEU-WBWCHXL-CJKHDWH-OASDMTO-LUMVE6W-6WZV4Q2" introducedBy="">
+            <device id="MY7ZZ6S-US7AVDB-S4ZTBDD-2TUA6QN-FB7KNBF-E7L5MF3-JKNRJMX-YPH5VAF" introducedBy="">
                 <encryptionPassword></encryptionPassword>
             </device>
             <minDiskFree unit="%">1</minDiskFree>
