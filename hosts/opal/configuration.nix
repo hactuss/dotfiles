@@ -117,7 +117,9 @@
     LANG = "de_DE.UTF-8";
   };
   environment.systemPackages = with pkgs; [
-    ((pkgs.ffmpeg-full.override {withUnfree = true;}).overrideAttrs (_: {doCheck = false;}))
+    ((pkgs.ffmpeg-full.override {withUnfree = true;}).overrideAttrs (_: {
+      doCheck = false;
+    }))
     # alacritty
     # alsa-utils
     # anki
@@ -214,6 +216,7 @@
     lsd
     ly
     mpv
+    nnn
     obsidian
     openssl
     powerstat
