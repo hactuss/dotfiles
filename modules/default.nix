@@ -45,16 +45,12 @@
   thinkpadSystem = map (module: my-variables.modulesPath + "/system" + "/${module}") [
     "auto-cpufreq"
     "upower"
-    "hjem"
+    # "hjem"
   ];
   thinkpadPrograms = map (module: my-variables.modulesPath + "/programs" + "/${module}") [];
   thinkpadServices = map (module: my-variables.modulesPath + "/services" + "/${module}") [
-<<<<<<< HEAD
     # "syncthing"
-=======
-    # "syncthing
     # "freshrss"
->>>>>>> e09fae0 (freshrrs)
   ];
   thinkpadUtils = map (module: my-variables.modulesPath + "/utils" + "/${module}") [];
 }
