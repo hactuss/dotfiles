@@ -9,6 +9,8 @@ alias gpl='git pull --rebase'
 alias switch='pushd $HOME/dotfiles; ga ; sudo nixos-rebuild switch --flake $HOME/dotfiles --impure; popd;'
 alias cp='cp -r'
 alias ls='lsd'
+# alias ls='exa'
+alias grep='rg'
 
 if [[ "$(uname -n)" == "opal" ]]; then
     PS1='#\[\e[38;5;105m\]\h\[\e[0m\] \[\e[3m\]<\u>\[\e[0m\]: \[\e[1m\]\w\[\e[0m\] \\$ '

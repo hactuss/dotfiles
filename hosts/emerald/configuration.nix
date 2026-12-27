@@ -20,7 +20,7 @@
       efi.canTouchEfiVariables = true;
       limine.style.wallpaperStyle = "centered";
     };
-    kernelPackages = pkgs.linuxPackages_6_18;
+    kernelPackages = pkgs.linuxPackages_latest;
     kernelParams = [
       #    "quiet"
       "splash"
