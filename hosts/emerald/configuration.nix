@@ -220,6 +220,7 @@
     xmrig
     xwayland-satellite
     xxd
+    yt-dlp
     zed-editor
     zlib
   ];
