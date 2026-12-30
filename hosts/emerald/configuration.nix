@@ -173,6 +173,7 @@
     alejandra
     btop
     cbonsai
+    chromaprint
     cmatrix
     cowsay
     cudaPackages.cudatoolkit
@@ -200,6 +201,7 @@
     openssl
     pciutils
     pcmanfm
+    picard
     prismlauncher
     pstree
     r2modman
