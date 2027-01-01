@@ -181,6 +181,7 @@
     davinci-resolve
     ddrescue
     dysk
+    eza
     fastfetch
     fastfetch
     feh
@@ -204,6 +205,8 @@
     picard
     prismlauncher
     pstree
+    # broken builder:
+    # puddletag
     r2modman
     ripgrep
     screenfetch
